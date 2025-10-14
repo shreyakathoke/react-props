@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.sec41h {
+    width: 40%;
+    font-size: 30px;
+    color: rgb(1, 1, 87);
+    font-weight: 700;
+}
+
+.main-sec4 {
+    width: 100%;
+    flex-wrap: wrap;
+    padding-bottom: 50px;
+}
+
+.head-sec4 {
+    width: 95%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.sec42h {
+    width: 55%;
+}
+
+@media(max-width:768px){
+
+    .head-sec4{
+        justify-content: center;
+    }
+    .sec41h{
+        width: 100%;
+        text-align: center;
+
+    }
+
+    .sec42h {
+        width: 85%;
+        margin-top: 20px    ;
+    }
+
+    #butt42 {
+        width: 40%;
+        font-size: 13px;
+    }
+
+
+
+}
+
+.sec42-ul {
+    width: 100%;
+}
+
+#butt42 {
+    width: 150px;
+    background-color: orange;
+    color: white;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.a42 {
+    color: black;
+}
+
+.a42:hover {
+    color: orange;
+}
+
+.sec4-body {
+    width: 95%;
+}
+
+.bx1 {
+    width: 100%;
+}
+
+.bx-main {
+    width: 90%;
+    flex-wrap: wrap;
+}
+
+.bx-cr {
+    width: 100%;
+    height: 350px;
+    background-image: url(Images/illustration/pro-8.jpg);
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.bx-cr2 {
+    width: 100%;
+    height: 350px;
+    background-image: url(Images/illustration/proimg2.jpg);
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.bx-cr3 {
+    width: 100%;
+    height: 350px;
+    background-image: url(Images/illustration/proimg3.jpg);
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.bx-cr4 {
+    width: 100%;
+    height: 350px;
+    background-image: url(Images/illustration/proimg4.jpg);
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+#butt-ho{
+    width: 70px;
+    border-radius: 20px;
+    color: white;
+}
+
+.bx-cr1{
+    font-weight: 500;
+    color: rgb(0, 0, 70);
+}
+
+.bx-pr{
+    font-weight: 700;
+    color: rgb(0, 0, 70);
+
+
+}

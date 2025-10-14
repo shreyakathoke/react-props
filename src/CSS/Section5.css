@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main5-sec {
+    width: 100%;
+    padding-bottom: 50px;
+}
+
+.sec51 {
+    width: 100%;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+#sectt{
+    width: 98%;
+    height: 500px;
+    /* height: 100px; */
+
+}
+
+@media(max-width:514px){
+    #sectt{
+        height: 100%;
+    }
+}
+
+#sectimg51{
+    width: 100%;
+    height: 100%;
+    background-position: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+
+
+.sec52-main{
+    width: 98%;
+    height: 500px;
+    background-color: rgb(202, 232, 245);
+    border-radius: 10px;
+    padding-top: 35px;
+    padding-left: 20px;
+    flex-direction: column;
+    display: grid;
+    gap: 15px;
+}
+
+.sec52t{
+    font-size: 25px;
+    font-family:cursive;
+    font-weight: 800;
+    color: orange;
+    font-style: italic;
+}
+
+
+.sec52t2{
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 900;
+    color: rgb(0, 0, 52);
+}
+
+.sec52t3{
+    width: 80%;
+}
+
+#butt52{
+    width: 120px;
+    border-radius: 20px;
+}
