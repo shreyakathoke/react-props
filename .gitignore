@@ -6,3 +6,7 @@ dist/
 
 # Logs
 *.log
+
+# Optional OS files
+.DS_Store
+Thumbs.db
